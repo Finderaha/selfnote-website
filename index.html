@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SelfNote 自在笔记 - 一款纯粹的本地优先笔记应用，数据掌握在自己手中，支持 Markdown 和 WebDAV 同步。">
+    <title>SelfNote —— 自在笔记</title>
+    <!-- 引入现代化字体 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+    <header class="glass-header">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="logo.png" alt="SelfNote Logo" class="logo-img"> SelfNote——自在笔记
+            </div>
+            <nav>
+                <a href="#features" class="nav-link">功能特性</a>
+                <a href="#story" class="nav-link">关于我们</a>
+                <a href="#contact" class="btn btn-primary">联系开发者</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 主视觉英雄区 -->
+        <section class="hero-section reveal">
+            <div class="container hero-content">
+                <div class="badge">数据属于你自己 ✨</div>
+                <h1 class="hero-title">
+                    简单，干净，且<span class="text-gradient">完全自由</span>。
+                </h1>
+                <p class="hero-subtitle">
+                    SelfNote 自在笔记是一款纯粹的笔记应用。摆脱云端空间的束缚，拒绝功能臃肿的干扰。让你的数据真正掌握在自己手中，隐私坚如磐石。
+                </p>
+                <div class="hero-actions">
+                    <a href="#features" class="btn btn-primary btn-large">探索核心功能</a>
+                    <a href="#contact" class="btn btn-secondary btn-large">获取应用</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 缘起/故事区域 -->
+        <section id="story" class="story-section reveal">
+            <div class="container">
+                <div class="story-card glass-panel">
+                    <div class="quote-icon">“</div>
+                    <div class="story-text">
+                        <p class="quote">笔记软件的云空间太小，而且万一哪天下架了怎么办？</p>
+                        <p class="author">— 来自女朋友的一句抱怨</p>
+                    </div>
+                    <div class="story-context">
+                        <p>因为这句抱怨，SelfNote 诞生了。</p>
+                        <p>作为本地应用，你永远无需担心它在云端下架。数据存储在你自己的网盘中，不怕丢失，甚至换设备也能无缝衔接。最重要的是，在这里，你的数据完全属于你，不被任何人窥探。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 核心功能区域 -->
+        <section id="features" class="features-section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>专注体验，功能不妥协</h2>
+                    <p>为你提供记录生活和知识的最核心模块，抛弃一切不必要的复杂。</p>
+                </div>
+
+                <div class="bento-grid">
+                    <!-- markdown -->
+                    <div class="bento-card glass-panel reveal" style="--delay: 100ms;">
+                        <div class="card-icon gradient-bg-1">✍️</div>
+                        <h3>完全支持 Markdown</h3>
+                        <p>支持标题、加粗、列表等常见 Markdown 语法，为你提供极致专注的写作体验，所想即所得。</p>
+                    </div>
+
+                    <!-- 标签管理 -->
+                    <div class="bento-card glass-panel reveal" style="--delay: 200ms;">
+                        <div class="card-icon gradient-bg-2">🏷️</div>
+                        <h3>多维标签管理</h3>
+                        <p>使用 <code>#标签</code> 即可为笔记添加分类。构建灵活且强大的个人知识脉络，轻松整理和查找不同主题内容。</p>
+                    </div>
+
+                    <!-- 图片支持 -->
+                    <div class="bento-card glass-panel reveal" style="--delay: 300ms;">
+                        <div class="card-icon gradient-bg-3">🖼️</div>
+                        <h3>无缝图片插入</h3>
+                        <p>在笔记中一键插入和管理图片。文字与图像相辅相成，帮你记录更完整的信息和灵感。</p>
+                    </div>
+
+                    <!-- WebDAV -->
+                    <div class="bento-card glass-panel reveal" style="--delay: 400ms;">
+                        <div class="card-icon gradient-bg-4">☁️</div>
+                        <h3>WebDAV 自由同步</h3>
+                        <p>可自由连接坚果云等支持 WebDAV 的云存储。数据只保存在你的私人领地，完全不受厂商平台与空间限制。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 为什么选择我们 -->
+        <section class="why-section reveal">
+            <div class="container container-narrow">
+                <div class="glass-panel why-box">
+                    <h2 class="text-center">为什么选择 SelfNote？</h2>
+                    <ul class="check-list">
+                        <li>
+                            <div class="check-icon">✓</div>
+                            <div>
+                                <strong>数据绝对属于你自己</strong>
+                                <span>本地优先架构，应用开发者无法访问你的任何笔记。</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="check-icon">✓</div>
+                            <div>
+                                <strong>不受云空间配额限制</strong>
+                                <span>依托于你的私人网盘，想写多少就写多少。</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="check-icon">✓</div>
+                            <div>
+                                <strong>支持私有云安全同步</strong>
+                                <span>数据掌握在手，无论任何时候都能随时带走。</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="check-icon">✓</div>
+                            <div>
+                                <strong>简单干净的笔记体验</strong>
+                                <span>无论是写日记、记录灵感还是整理知识，它都能成为你最可靠的长期工具。</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3 class="logo"><img src="logo.png" alt="SelfNote Logo" class="logo-img"> SelfNote——自在笔记</h3>
+                <p>真正属于你的自在笔记。</p>
+            </div>
+
+            <div class="contact-box glass-panel reveal">
+                <h3>联系开发者</h3>
+                <p>如果你有建议或有任何问题，欢迎随时与我联系交流：</p>
+                <div class="wechat-badge">
+                    <span class="wechat-icon">💬</span>
+                    <span class="wechat-label">微信号：</span>
+                    <strong class="wechat-id">finderha</strong>
+                </div>
+                <p class="hint-text">通过微信与我直接沟通，反馈开发需求或获取应用最新动态。</p>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 SelfNote. All Rights Reserved. Designed with passion.
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
